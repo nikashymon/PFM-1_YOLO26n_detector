@@ -1,0 +1,1 @@
+C:\Users\Admin\dev\PFM-1_YOLO26n\app\third_party\ultralytics_yolo\android\src\main\cpp\CMakeLists.txt

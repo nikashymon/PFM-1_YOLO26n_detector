@@ -1,0 +1,1 @@
+C:\Users\Admin\dev\PFM-1_YOLO26n\app\build\ultralytics_yolo\intermediates\cxx\Debug\4n6v3v1t\obj\x86
